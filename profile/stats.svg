@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Alexander Tong&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 2750, Total Commits  (last year) : 95, Total PRs: 91, Total Issues: 42, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 2751, Total Commits  (last year) : 95, Total PRs: 91, Total Issues: 42, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 59.94625612027332;
+        stroke-dashoffset: 59.945722026556204;
       }
     }
   
